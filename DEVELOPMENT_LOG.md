@@ -18,9 +18,19 @@ This log tracks completed development milestones and their corresponding verifie
 
 ## Module 2: Premium Portfolio Design Foundation
 - **Status:** Completed
+- **Commit:** `ebccd4a` (`feat: establish premium portfolio design system`)
 - **Summary:**
   - Established dark-themed color palette (`#0B0D12` primary, `#11141C` secondary, `#F5F6FA` / `#A1A6B3` / `#737987` text hierarchy, `#7C6AF6` restrained electric violet-blue accent).
   - Configured lightweight typography (`Inter` & `JetBrains Mono` via Google Fonts with system fallbacks) and fluid responsive heading scale.
   - Created modular CSS architecture (`src/styles/tokens.css`, `src/styles/global.css`, `src/styles/components.css`) with reusable buttons, links, cards, badges, containers, responsive grids, keyboard `:focus-visible` states, and `prefers-reduced-motion` support.
   - Updated `index.html`, `src/index.css`, `src/App.jsx`, and `src/App.css` to establish the initial application shell.
-- **Commit:** *(Pending Module 2 commit verification)*
+
+---
+
+## Module 3: Hero Section & Responsive Navigation
+- **Status:** Completed
+- **Summary:**
+  - Added `src/data/portfolioData.js` containing verified hero copy, navigation items, and social profile URLs.
+  - Built `src/components/Navbar.jsx` and `src/components/Navbar.css` with sticky glassmorphic header, brand mark, desktop nav links, active state, and accessible mobile hamburger menu (Escape key and click-to-close support).
+  - Built `src/sections/Hero.jsx` and `src/sections/Hero.css` with availability badge, introduction label, single primary `<h1>`, verified summary, `View My Work` (`#projects`) CTA, safe disabled placeholder for `Download Resume` (awaiting resume PDF), and accessible Lucide icon links for GitHub, LinkedIn, LeetCode, and Codeforces.
+- **Commit:** *(Pending Module 3 commit verification)*

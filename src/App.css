@@ -9,17 +9,3 @@
 .shell-main {
   flex: 1;
 }
-
-.shell-card {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-5);
-  max-width: 680px;
-}
-
-.shell-card-content {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: var(--space-3);
-}
