@@ -92,8 +92,19 @@ This log tracks completed development milestones and their corresponding verifie
 
 ## Module 9: Professional Footer & Final Navigation Polish
 - **Status:** Completed
+- **Commit:** `9db1f8a` (`feat: add professional footer and navigation polish`)
 - **Summary:**
   - Aligned `NAV_LINKS` order in `src/data/portfolioData.js` with the rendered page section order (`Home`, `About`, `Skills`, `Projects`, `Experience`, `Achievements`, `Contact`) and added `FOOTER_DATA`.
   - Built `src/components/Footer.jsx` and `src/components/Footer.css` with brand/tagline, quick section links, `Back to Top` (`#home`), dynamic copyright year, and verified social profile icon links.
   - Integrated `<Footer />` into `src/App.jsx`.
-- **Commit:** *(Pending Module 9 commit verification)*
+
+---
+
+## Module 10: SEO, Accessibility & Performance Optimization
+- **Status:** Completed
+- **Summary:**
+  - Updated `index.html` with verified title, meta description, author metadata, Open Graph, and Twitter Card metadata (without inventing unverified canonical domains or social images).
+  - Added `public/robots.txt` allowing public crawling (omitted `sitemap.xml` pending a verified production domain).
+  - Removed unused Vite starter assets (`public/icons.svg`, `src/assets/hero.png`, `src/assets/react.svg`, `src/assets/vite.svg`) to keep the production output lean.
+  - Verified semantic landmarks, heading hierarchy, accessible names, focus visibility, and reduced-motion rules across existing components.
+- **Commit:** *(Pending Module 10 commit verification)*
