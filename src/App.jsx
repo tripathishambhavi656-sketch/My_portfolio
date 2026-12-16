@@ -6,6 +6,7 @@ import Projects from './sections/Projects'
 import Experience from './sections/Experience'
 import Achievements from './sections/Achievements'
 import Contact from './sections/Contact'
+import Footer from './components/Footer'
 import './App.css'
 
 function App() {
@@ -26,6 +27,8 @@ function App() {
         <Achievements />
         <Contact />
       </main>
+
+      <Footer />
     </div>
   )
 }

@@ -2,8 +2,8 @@ export const NAV_LINKS = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
   { label: 'Skills', href: '#skills' },
-  { label: 'Experience', href: '#experience' },
   { label: 'Projects', href: '#projects' },
+  { label: 'Experience', href: '#experience' },
   { label: 'Achievements', href: '#achievements' },
   { label: 'Contact', href: '#contact' },
 ]
@@ -280,4 +280,9 @@ export const CONTACT_SECTION = {
     "I'm open to software engineering opportunities and meaningful conversations about technology and development. Feel free to reach out.",
   email: 'shambhavi.tripathi656@gmail.com',
   mailto: 'mailto:shambhavi.tripathi656@gmail.com',
+}
+
+export const FOOTER_DATA = {
+  name: 'Shambhavi Tripathi',
+  tagline: 'Building thoughtful digital experiences through software engineering.',
 }
