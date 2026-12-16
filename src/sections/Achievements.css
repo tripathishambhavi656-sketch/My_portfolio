@@ -1,0 +1,118 @@
+/* Achievements & Certifications Section */
+
+.achievements-blocks {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.achievements-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.achievements-group-title {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.achievement-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  height: 100%;
+}
+
+.achievement-card-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.achievement-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.15rem;
+  height: 2.15rem;
+  border-radius: var(--radius-md);
+  background-color: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent-hover);
+  flex-shrink: 0;
+}
+
+.achievement-title {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  color: var(--text-primary);
+  line-height: var(--leading-snug);
+}
+
+.achievement-description {
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+  color: var(--text-secondary);
+  flex: 1;
+}
+
+.achievement-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.achievement-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-default);
+  color: var(--text-secondary);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+  transition:
+    color var(--transition-fast),
+    border-color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.achievement-link:hover {
+  color: var(--text-primary);
+  border-color: var(--accent-border);
+  background-color: var(--accent-soft);
+}
+
+.certification-card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  height: 100%;
+}
+
+.certification-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.certification-title {
+  font-size: var(--text-base);
+  font-weight: var(--weight-semibold);
+  color: var(--text-primary);
+  line-height: var(--leading-snug);
+}
+
+.certification-issuer {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}

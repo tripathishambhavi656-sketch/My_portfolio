@@ -62,8 +62,18 @@ This log tracks completed development milestones and their corresponding verifie
 
 ## Module 6: Professional Experience Section
 - **Status:** Completed
+- **Commit:** `300938b` (`feat: add professional experience section`)
 - **Summary:**
   - Extended `src/data/portfolioData.js` with `EXPERIENCE_SECTION` and `EXPERIENCE_DATA` in reverse chronological order (`Wellbridge Global Solutions`, `The Developers Arena`, `CSI`).
   - Built `src/sections/Experience.jsx` and `src/sections/Experience.css` (`#experience`) with an accessible semantic timeline, role/organization/duration headers, and concise verified descriptions.
   - Integrated `<Experience />` into `src/App.jsx` (existing Navbar `#experience` anchor verified).
-- **Commit:** *(Pending Module 6 commit verification)*
+
+---
+
+## Module 7: Achievements & Certifications Section
+- **Status:** Completed
+- **Summary:**
+  - Extended `src/data/portfolioData.js` with `ACHIEVEMENTS_SECTION`, `ACHIEVEMENTS_DATA` (Competitive Programming, Technical Leadership, Project Development), and `CERTIFICATIONS_DATA` (Java Certification — HackerRank, Full-Stack Certification, Gen AI and AI Agents Certification — Microsoft).
+  - Built `src/sections/Achievements.jsx` and `src/sections/Achievements.css` (`#achievements`) with distinct Achievements and Certifications groups, verified external links, and zero fabricated credentials or links.
+  - Integrated `<Achievements />` into `src/App.jsx`.
+- **Commit:** *(Pending Module 7 commit verification)*

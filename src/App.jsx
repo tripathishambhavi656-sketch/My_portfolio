@@ -4,6 +4,7 @@ import About from './sections/About'
 import Skills from './sections/Skills'
 import Projects from './sections/Projects'
 import Experience from './sections/Experience'
+import Achievements from './sections/Achievements'
 import './App.css'
 
 function App() {
@@ -21,6 +22,7 @@ function App() {
         <Skills />
         <Projects />
         <Experience />
+        <Achievements />
       </main>
     </div>
   )

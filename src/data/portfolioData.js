@@ -215,3 +215,60 @@ export const EXPERIENCE_DATA = [
       'Contributed to user research and interface design, using feedback and usability considerations to improve user experience.',
   },
 ]
+
+export const ACHIEVEMENTS_SECTION = {
+  eyebrow: 'Recognition',
+  title: 'Achievements & Certifications',
+  subtitle:
+    'Milestones and certifications reflecting my commitment to continuous learning and technical growth.',
+}
+
+export const ACHIEVEMENTS_DATA = [
+  {
+    id: 'competitive-programming',
+    title: 'Competitive Programming',
+    description: 'Solved 1500+ DSA problems across LeetCode and Codeforces.',
+    links: [
+      { label: 'LeetCode', href: 'https://leetcode.com/u/shambhavii_08/' },
+      { label: 'Codeforces', href: 'https://codeforces.com/profile/Blackbeard99/' },
+    ],
+  },
+  {
+    id: 'technical-leadership',
+    title: 'Technical Leadership',
+    description:
+      'Delivered 10+ workshops and technical sessions as CSI Trainee and Team Leader.',
+    links: [],
+  },
+  {
+    id: 'project-development',
+    title: 'Project Development',
+    description:
+      'Successfully deployed DesignForge and Resume Bullet Generator.',
+    links: [
+      { label: 'DesignForge', href: 'https://design-forge-pied.vercel.app/' },
+      {
+        label: 'Resume Bullet Generator',
+        href: 'https://resume-bullet-generator-three.vercel.app/',
+      },
+    ],
+  },
+]
+
+export const CERTIFICATIONS_DATA = [
+  {
+    id: 'java-hackerrank',
+    title: 'Java Certification',
+    issuer: 'HackerRank',
+  },
+  {
+    id: 'fullstack',
+    title: 'Full-Stack Certification',
+    issuer: null,
+  },
+  {
+    id: 'genai-microsoft',
+    title: 'Gen AI and AI Agents Certification',
+    issuer: 'Microsoft',
+  },
+]
