@@ -1,0 +1,48 @@
+/* Technical Skills Section */
+
+.skills-grid {
+  align-items: stretch;
+}
+
+.skill-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.skill-card-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.skill-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.15rem;
+  height: 2.15rem;
+  border-radius: var(--radius-md);
+  background-color: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent-hover);
+  flex-shrink: 0;
+}
+
+.skill-card-title {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  color: var(--text-primary);
+}
+
+.skill-badge {
+  transition:
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.skill-card:hover .skill-badge {
+  border-color: var(--border-default);
+  color: var(--text-primary);
+}

@@ -29,8 +29,20 @@ This log tracks completed development milestones and their corresponding verifie
 
 ## Module 3: Hero Section & Responsive Navigation
 - **Status:** Completed
+- **Commit:** `f4f1de4` (`feat: build responsive hero section and navigation`)
 - **Summary:**
   - Added `src/data/portfolioData.js` containing verified hero copy, navigation items, and social profile URLs.
   - Built `src/components/Navbar.jsx` and `src/components/Navbar.css` with sticky glassmorphic header, brand mark, desktop nav links, active state, and accessible mobile hamburger menu (Escape key and click-to-close support).
   - Built `src/sections/Hero.jsx` and `src/sections/Hero.css` with availability badge, introduction label, single primary `<h1>`, verified summary, `View My Work` (`#projects`) CTA, safe disabled placeholder for `Download Resume` (awaiting resume PDF), and accessible Lucide icon links for GitHub, LinkedIn, LeetCode, and Codeforces.
-- **Commit:** *(Pending Module 3 commit verification)*
+
+---
+
+## Module 4: About Me & Technical Skills Sections
+- **Status:** Completed
+- **Summary:**
+  - Added `scroll-padding-top: 5rem` in `src/styles/global.css` so sticky navigation does not obscure section headings on anchor scroll.
+  - Extended `src/data/portfolioData.js` with verified `ABOUT_DATA` and `SKILL_CATEGORIES` (6 categories, zero unverified skills or fake proficiency ratings).
+  - Built `src/sections/About.jsx` / `About.css` (`#about`) with editorial two-column layout and structured academic/focus summary card.
+  - Built `src/sections/Skills.jsx` / `Skills.css` (`#skills`) with responsive 3-column/2-column/1-column category cards and clean technology badges.
+  - Integrated `<About />` and `<Skills />` into `src/App.jsx`.
+- **Commit:** *(Pending Module 4 commit verification)*

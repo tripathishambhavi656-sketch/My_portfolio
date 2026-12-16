@@ -41,3 +41,77 @@ export const SOCIAL_LINKS = [
     ariaLabel: 'Visit Shambhavi Tripathi on Codeforces',
   },
 ]
+
+export const ABOUT_DATA = {
+  eyebrow: 'About',
+  title: 'A Little About Me',
+  paragraphs: [
+    'I am a Computer Science Engineering undergraduate at Ajay Kumar Garg Engineering College, maintaining a current CGPA of 8.18.',
+    'I enjoy building full-stack web applications and solving practical software development problems—from designing clean, responsive user interfaces to structuring backend APIs and managing relational databases.',
+    'Through hands-on internships and personal projects, I have worked across the stack to ship reliable software while continuously sharpening my programming and problem-solving skills.',
+  ],
+  highlights: [
+    {
+      label: 'Education',
+      value: 'Ajay Kumar Garg Engineering College',
+      detail: 'B.Tech in Computer Science Engineering (Oct 2023 – Present)',
+    },
+    {
+      label: 'Academic Standing',
+      value: '8.18 CGPA',
+      detail: 'Computer Science & Engineering',
+    },
+    {
+      label: 'Engineering Focus',
+      value: 'Full-Stack Development',
+      detail: 'Frontend UI, REST APIs, Databases & Reliable Software',
+    },
+  ],
+}
+
+export const SKILL_CATEGORIES = [
+  {
+    id: 'languages',
+    title: 'Programming Languages',
+    items: ['Java', 'JavaScript', 'TypeScript', 'Python'],
+  },
+  {
+    id: 'frontend',
+    title: 'Frontend Development',
+    items: ['HTML5', 'CSS3', 'React.js', 'Vite', 'Responsive Design'],
+  },
+  {
+    id: 'backend',
+    title: 'Backend Development',
+    items: [
+      'Node.js',
+      'Express.js',
+      'REST APIs',
+      'Middleware',
+      'Authentication',
+      'Validation',
+      'Error Handling',
+    ],
+  },
+  {
+    id: 'databases',
+    title: 'Databases',
+    items: ['SQL', 'MySQL', 'Database Design'],
+  },
+  {
+    id: 'core-cs',
+    title: 'Core Computer Science',
+    items: [
+      'Data Structures and Algorithms',
+      'Object-Oriented Programming',
+      'DBMS',
+      'Operating Systems',
+      'Computer Networks',
+    ],
+  },
+  {
+    id: 'tools',
+    title: 'Development Tools',
+    items: ['Git', 'GitHub', 'Vercel', 'VS Code', 'Figma'],
+  },
+]
