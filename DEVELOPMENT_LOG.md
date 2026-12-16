@@ -39,10 +39,21 @@ This log tracks completed development milestones and their corresponding verifie
 
 ## Module 4: About Me & Technical Skills Sections
 - **Status:** Completed
+- **Commit:** `fee05bd` (`feat: add about and technical skills sections`)
 - **Summary:**
   - Added `scroll-padding-top: 5rem` in `src/styles/global.css` so sticky navigation does not obscure section headings on anchor scroll.
   - Extended `src/data/portfolioData.js` with verified `ABOUT_DATA` and `SKILL_CATEGORIES` (6 categories, zero unverified skills or fake proficiency ratings).
   - Built `src/sections/About.jsx` / `About.css` (`#about`) with editorial two-column layout and structured academic/focus summary card.
   - Built `src/sections/Skills.jsx` / `Skills.css` (`#skills`) with responsive 3-column/2-column/1-column category cards and clean technology badges.
   - Integrated `<About />` and `<Skills />` into `src/App.jsx`.
-- **Commit:** *(Pending Module 4 commit verification)*
+
+---
+
+## Module 5: Projects Showcase Section
+- **Status:** Completed
+- **Summary:**
+  - Extended `src/data/portfolioData.js` with `PROJECTS_SECTION` and `PROJECTS_DATA` containing all 5 verified projects (`DesignForge`, `Resume Bullet Generator`, `Weather Application`, `TaskFlow`, `URL Shortener`).
+  - Built reusable `src/components/ProjectCard.jsx` and `src/components/ProjectCard.css` featuring subtle featured treatment for `DesignForge` and `Resume Bullet Generator`, technology badges, and accessible `Live Demo` + `GitHub` links (`target="_blank"` + `rel="noopener noreferrer"`).
+  - Built `src/sections/Projects.jsx` and `src/sections/Projects.css` (`#projects`) using responsive `.grid.grid-3`.
+  - Integrated `<Projects />` into `src/App.jsx`.
+- **Commit:** *(Pending Module 5 commit verification)*

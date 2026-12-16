@@ -115,3 +115,69 @@ export const SKILL_CATEGORIES = [
     items: ['Git', 'GitHub', 'Vercel', 'VS Code', 'Figma'],
   },
 ]
+
+export const PROJECTS_SECTION = {
+  eyebrow: 'Projects',
+  title: 'Selected Projects',
+  subtitle:
+    "Some of the applications I've built while exploring full-stack development, APIs, and practical software solutions.",
+}
+
+export const PROJECTS_DATA = [
+  {
+    id: 'design-forge',
+    title: 'DesignForge',
+    subtitle: 'Full-Stack LLD Practice Platform',
+    description:
+      'A full-stack platform for practicing low-level design challenges, with user authentication, personalized attempt history, and structured problem-solving workflows.',
+    technologies: ['React.js', 'JavaScript', 'Node.js', 'Express.js', 'MySQL'],
+    liveUrl: 'https://design-forge-pied.vercel.app/',
+    githubUrl: 'https://github.com/tripathishambhavi656-sketch/design-forge',
+    featured: true,
+  },
+  {
+    id: 'resume-bullet-generator',
+    title: 'Resume Bullet Generator',
+    subtitle: 'AI-Powered Resume Assistant',
+    description:
+      'An application that generates ATS-friendly resume bullet points using AI, with a responsive interface and reusable React components.',
+    technologies: ['React.js', 'JavaScript', 'CSS'],
+    liveUrl: 'https://resume-bullet-generator-three.vercel.app/',
+    githubUrl:
+      'https://github.com/tripathishambhavi656-sketch/resume-bullet-generator',
+    featured: true,
+  },
+  {
+    id: 'weather-app',
+    title: 'Weather Application',
+    subtitle: 'Real-Time Weather Application',
+    description:
+      'A weather application that retrieves weather information for searched cities and displays temperature, conditions, humidity, and wind details.',
+    technologies: ['HTML5', 'CSS3', 'JavaScript', 'OpenWeatherMap API'],
+    liveUrl: 'https://weather-app-nu-neon-62.vercel.app',
+    githubUrl: 'https://github.com/tripathishambhavi656-sketch/weather_app',
+    featured: false,
+  },
+  {
+    id: 'taskflow',
+    title: 'TaskFlow',
+    subtitle: 'Task Management Application',
+    description:
+      'A simple task management application that allows users to add tasks, mark them as complete, and delete tasks with input validation.',
+    technologies: ['HTML5', 'CSS3', 'JavaScript'],
+    liveUrl: 'https://task-flow-five-plum.vercel.app',
+    githubUrl: 'https://github.com/tripathishambhavi656-sketch/TaskFlow',
+    featured: false,
+  },
+  {
+    id: 'url-shortener',
+    title: 'URL Shortener',
+    subtitle: 'URL Shortening Application',
+    description:
+      'A web application that shortens long URLs using the TinyURL API, with input validation and a copy-to-clipboard feature.',
+    technologies: ['HTML5', 'CSS3', 'JavaScript', 'TinyURL API'],
+    liveUrl: 'https://url-shortener-liard-rho.vercel.app',
+    githubUrl: 'https://github.com/tripathishambhavi656-sketch/url-shortener',
+    featured: false,
+  },
+]

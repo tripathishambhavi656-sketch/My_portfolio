@@ -2,6 +2,7 @@ import Navbar from './components/Navbar'
 import Hero from './sections/Hero'
 import About from './sections/About'
 import Skills from './sections/Skills'
+import Projects from './sections/Projects'
 import './App.css'
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
         <Hero />
         <About />
         <Skills />
+        <Projects />
       </main>
     </div>
   )
