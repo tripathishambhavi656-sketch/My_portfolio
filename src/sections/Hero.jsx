@@ -41,7 +41,7 @@ export default function Hero() {
             {HERO_DATA.resumePath ? (
               <a
                 href={HERO_DATA.resumePath}
-                download
+                download="Shambhavi_Tripathi_Resume.pdf"
                 className="btn btn-secondary hero-btn"
               >
                 <Download size={16} aria-hidden="true" />

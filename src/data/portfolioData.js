@@ -16,7 +16,7 @@ export const HERO_DATA = {
   description:
     "I'm a Computer Science undergraduate and Full Stack Developer interested in building responsive applications, backend APIs, and reliable software solutions.",
   status: 'Open to Software Engineering Opportunities',
-  resumePath: null, // Set to '/resume.pdf' once the PDF is placed in public/
+  resumePath: '/resume.pdf',
 }
 
 export const SOCIAL_LINKS = [

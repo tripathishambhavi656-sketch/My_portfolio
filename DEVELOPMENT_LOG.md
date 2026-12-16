@@ -102,9 +102,24 @@ This log tracks completed development milestones and their corresponding verifie
 
 ## Module 10: SEO, Accessibility & Performance Optimization
 - **Status:** Completed
+- **Commit:** `0f51dab` (`perf: optimize portfolio SEO accessibility and performance`)
 - **Summary:**
   - Updated `index.html` with verified title, meta description, author metadata, Open Graph, and Twitter Card metadata (without inventing unverified canonical domains or social images).
   - Added `public/robots.txt` allowing public crawling (omitted `sitemap.xml` pending a verified production domain).
   - Removed unused Vite starter assets (`public/icons.svg`, `src/assets/hero.png`, `src/assets/react.svg`, `src/assets/vite.svg`) to keep the production output lean.
   - Verified semantic landmarks, heading hierarchy, accessible names, focus visibility, and reduced-motion rules across existing components.
-- **Commit:** *(Pending Module 10 commit verification)*
+
+---
+
+## Module 11: Final Quality Assurance & Release Readiness
+- **Status:** Completed (zero code changes required; `vite build` and `oxlint` passed)
+
+---
+
+## Module 12: Final Resume Integration & Release Verification
+- **Status:** Completed
+- **Summary:**
+  - Verified `public/resume.pdf` (`142,326` bytes, `%PDF-1.5`).
+  - Enabled `resumePath: '/resume.pdf'` in `src/data/portfolioData.js` and configured `download="Shambhavi_Tripathi_Resume.pdf"` in `src/sections/Hero.jsx`.
+  - Verified `dist/resume.pdf` in production build and live local preview HTTP response.
+- **Commit:** *(Pending Module 12 commit verification)*
