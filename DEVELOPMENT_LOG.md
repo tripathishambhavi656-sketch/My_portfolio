@@ -51,9 +51,19 @@ This log tracks completed development milestones and their corresponding verifie
 
 ## Module 5: Projects Showcase Section
 - **Status:** Completed
+- **Commit:** `515003c` (`feat: add responsive projects showcase section`)
 - **Summary:**
   - Extended `src/data/portfolioData.js` with `PROJECTS_SECTION` and `PROJECTS_DATA` containing all 5 verified projects (`DesignForge`, `Resume Bullet Generator`, `Weather Application`, `TaskFlow`, `URL Shortener`).
   - Built reusable `src/components/ProjectCard.jsx` and `src/components/ProjectCard.css` featuring subtle featured treatment for `DesignForge` and `Resume Bullet Generator`, technology badges, and accessible `Live Demo` + `GitHub` links (`target="_blank"` + `rel="noopener noreferrer"`).
   - Built `src/sections/Projects.jsx` and `src/sections/Projects.css` (`#projects`) using responsive `.grid.grid-3`.
   - Integrated `<Projects />` into `src/App.jsx`.
-- **Commit:** *(Pending Module 5 commit verification)*
+
+---
+
+## Module 6: Professional Experience Section
+- **Status:** Completed
+- **Summary:**
+  - Extended `src/data/portfolioData.js` with `EXPERIENCE_SECTION` and `EXPERIENCE_DATA` in reverse chronological order (`Wellbridge Global Solutions`, `The Developers Arena`, `CSI`).
+  - Built `src/sections/Experience.jsx` and `src/sections/Experience.css` (`#experience`) with an accessible semantic timeline, role/organization/duration headers, and concise verified descriptions.
+  - Integrated `<Experience />` into `src/App.jsx` (existing Navbar `#experience` anchor verified).
+- **Commit:** *(Pending Module 6 commit verification)*

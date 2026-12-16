@@ -181,3 +181,37 @@ export const PROJECTS_DATA = [
     featured: false,
   },
 ]
+
+export const EXPERIENCE_SECTION = {
+  eyebrow: 'Career & Collaboration',
+  title: 'Experience',
+  subtitle:
+    'Practical experience through internships, technical collaboration, and design-focused work.',
+}
+
+export const EXPERIENCE_DATA = [
+  {
+    id: 'wellbridge',
+    organization: 'Wellbridge Global Solutions',
+    role: 'Full Stack Web Development Intern',
+    duration: 'July 2026 – September 2026',
+    description:
+      'Worked on responsive web application features across frontend and backend, integrated REST APIs, and debugged issues to improve application reliability.',
+  },
+  {
+    id: 'developers-arena',
+    organization: 'The Developers Arena',
+    role: 'Web Development Intern',
+    duration: 'April 2026 – June 2026',
+    description:
+      'Developed responsive web interfaces using HTML, CSS, and JavaScript, while debugging UI issues and improving code maintainability.',
+  },
+  {
+    id: 'csi',
+    organization: 'CSI',
+    role: 'UX Designer',
+    duration: 'September 2024 – November 2024',
+    description:
+      'Contributed to user research and interface design, using feedback and usability considerations to improve user experience.',
+  },
+]
