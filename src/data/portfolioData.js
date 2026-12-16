@@ -272,3 +272,12 @@ export const CERTIFICATIONS_DATA = [
     issuer: 'Microsoft',
   },
 ]
+
+export const CONTACT_SECTION = {
+  eyebrow: 'Contact',
+  title: "Let's Connect",
+  subtitle:
+    "I'm open to software engineering opportunities and meaningful conversations about technology and development. Feel free to reach out.",
+  email: 'shambhavi.tripathi656@gmail.com',
+  mailto: 'mailto:shambhavi.tripathi656@gmail.com',
+}

@@ -72,8 +72,18 @@ This log tracks completed development milestones and their corresponding verifie
 
 ## Module 7: Achievements & Certifications Section
 - **Status:** Completed
+- **Commit:** `e563484` (`feat: add achievements and certifications section`)
 - **Summary:**
   - Extended `src/data/portfolioData.js` with `ACHIEVEMENTS_SECTION`, `ACHIEVEMENTS_DATA` (Competitive Programming, Technical Leadership, Project Development), and `CERTIFICATIONS_DATA` (Java Certification — HackerRank, Full-Stack Certification, Gen AI and AI Agents Certification — Microsoft).
   - Built `src/sections/Achievements.jsx` and `src/sections/Achievements.css` (`#achievements`) with distinct Achievements and Certifications groups, verified external links, and zero fabricated credentials or links.
   - Integrated `<Achievements />` into `src/App.jsx`.
-- **Commit:** *(Pending Module 7 commit verification)*
+
+---
+
+## Module 8: Professional Contact Section
+- **Status:** Completed
+- **Summary:**
+  - Extended `src/data/portfolioData.js` with `CONTACT_SECTION` and reused `SOCIAL_LINKS` (`LinkedIn`, `GitHub`, `LeetCode`, `Codeforces`).
+  - Built `src/sections/Contact.jsx` and `src/sections/Contact.css` (`#contact`) with prominent `mailto:` email card, clean copy-email action with `aria-live` feedback, and accessible external profile links.
+  - Integrated `<Contact />` into `src/App.jsx` (existing Navbar `#contact` anchor verified).
+- **Commit:** *(Pending Module 8 commit verification)*
